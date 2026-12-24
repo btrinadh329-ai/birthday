@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="floating-hearts" aria-hidden="true">
+        <span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+    </div>
+
+    <div class="container">
+
+        <div class="panda-stage" aria-label="Cute birthday panda">
+            <div class="bamboo bamboo-left" aria-hidden="true"></div>
+            <div class="bamboo bamboo-right" aria-hidden="true"></div>
+            <div class="panda">
+                <div class="ear ear-left"></div>
+                <div class="ear ear-right"></div>
+                <div class="panda-head">
+                    <div class="patch patch-left"></div>
+                    <div class="patch patch-right"></div>
+                    <div class="eye eye-left"></div>
+                    <div class="eye eye-right"></div>
+                    <div class="cheek cheek-left"></div>
+                    <div class="cheek cheek-right"></div>
+                    <div class="nose"></div>
+                    <div class="smile"></div>
+                </div>
+                <div class="panda-body">
+                    <div class="panda-arm arm-left"></div>
+                    <div class="panda-arm arm-right"></div>
+                </div>
+            </div>
+            <div class="party-hat" aria-hidden="true">
+                <span>★</span>
+            </div>
+        </div>
+
+        <h1>A Special Surprise</h1>
+
+        <p class="subtitle">
+            Someone special has a beautiful day coming...
+        </p>
+
+        <div id="countdown-section">
+
+            <h2>Waiting for your special day 💕</h2>
+
+            <div class="countdown">
+
+                <div>
+                    <span id="days">00</span>
+                    <p>Days</p>
+                </div>
+
+                <div>
+                    <span id="hours">00</span>
+                    <p>Hours</p>
+                </div>
+
+                <div>
+                    <span id="minutes">00</span>
+                    <p>Minutes</p>
+                </div>
+
+                <div>
+                    <span id="seconds">00</span>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+
+            <p class="date">
+                🎂 25 December 2026 🎂
+            </p>
+
+        </div>
+
+        <div id="birthday-section" class="hidden">
+
+            <h1>🎉 IT'S TIME! 🎉</h1>
+
+            <p>Your special surprise is waiting for you ❤️</p>
+
+            <button onclick="openSurprise()">
+                Open Your Surprise 💌
+            </button>
+
+        </div>
+
+        <div id="video-section" class="hidden">
+
+            <h1>Happy Birthday! ❤️</h1>
+
+            <p>
+                You are special. May your life always be filled
+                with happiness, love and beautiful memories! 💗
+            </p>
+
+            <video id="birthdayVideo" controls playsinline>
+                <source src="birthday.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+        <footer>
+            Made with ❤️ Just for you
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
